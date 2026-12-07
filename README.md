@@ -1,25 +1,23 @@
 # Spider-Man Theme for Google TV
 
-A red and black Android TV home screen with a Spider-Man wallpaper, rounded cards, vertical app browsing, and a four-app dock. Built on [CleanYourTV](https://github.com/Gathin23/cleanyourtv).
+A red and black Android TV home screen with a Spider-Man wallpaper, rounded cards, vertical app browsing, and a four-app dock. The wallpaper, layout, and app banners are built into one APK.
 
 ![Spider-Man theme on TV](screenshot.png)
 
 ## Download
 
-Download [Spider-Man Theme for Google TV v1.0.0](https://github.com/ShahulHameed9912/Spider-Man-Theme-for-Google-TV/releases/tag/v1.0.0) and choose **Red-Hero-CleanYourTV-v1.0.0.zip** under Assets. The ZIP contains the customized APK, wallpaper, theme configuration, card banners, and installation guide.
-
-The default dock is YouTube, JioHotstar, Netflix, and Play Store. NetMirror appears in the app grid when installed. Multi-Screen Share and Google Play Games are hidden from this launcher, but remain installed on the TV.
+Get the latest [standalone APK](https://github.com/ShahulHameed9912/Spider-Man-Theme-for-Google-TV/releases/latest). Download the file ending in `.apk`; the source ZIP is for developers.
 
 ## Install
 
-1. Set up [CleanYourTV](https://github.com/Gathin23/cleanyourtv) and its `tools/venv` following the upstream README. Enable Wireless debugging on your Android TV and pair your computer with ADB.
-2. Extract the release ZIP. Install `CleanYourTV-Red-Hero.apk` with `adb -s TV_IP:PORT install -r CleanYourTV-Red-Hero.apk`.
-3. In the upstream CleanYourTV repository, run `TV_HOST=TV_IP:PORT tools/theme.sh /absolute/path/to/extracted/release-draft/theme`.
-4. Open the launcher and check the wallpaper, dock apps, and Down navigation. Choose it as Home using the upstream launcher setup instructions if desired.
-5. Disconnect ADB and turn off Wireless debugging on the TV.
+1. Copy the APK to an Android TV or Google TV running Android 8.0 or later. You can use a USB drive, a file transfer app, or another sideload method supported by your TV.
+2. Open the APK on the TV and allow installation from that file manager if Android asks.
+3. Launch **Spider-Man Theme for Google TV** and choose it as the Home app when the TV offers a Home picker. You can also open it from Apps without changing your default Home.
 
-The APK embeds the custom card banners. Applying the theme folder to an unmodified CleanYourTV APK changes the wallpaper and layout, but will not add those card images. The `banners/` folder in the ZIP is provided for anyone rebuilding the launcher. The APK was built from CleanYourTV commit `65397b9bf05da6f33154af22911903c77cd23034`. To remove the look while keeping CleanYourTV, run `TV_HOST=TV_IP:PORT tools/theme.sh --reset`. This release does not disable TV system packages.
+No separate theme transfer or CleanYourTV installation is needed. The dock shows YouTube, JioHotstar, Netflix, and Play Store when those apps are installed; missing apps are skipped. Other installed apps appear in the vertical grid.
 
-## Credits and rights
+This APK does not disable or remove system apps. On some Google TV models, the Home button remains controlled by the stock launcher until you change the default Home in TV settings. The optional Home redirect used on the original Croma TV is not included as an automatic setup step.
 
-CleanYourTV is by Gathin and is distributed under its MIT license, included in the ZIP. The theme publisher confirmed permission to redistribute the supplied Spider-Man wallpaper. App names and marks belong to their respective owners. This independent fan customization is not affiliated with Marvel, Sony, Google, Netflix, JioHotstar, or the app publishers.
+## Source and credits
+
+The [latest release](https://github.com/ShahulHameed9912/Spider-Man-Theme-for-Google-TV/releases/latest) includes a source ZIP and the MIT license. This launcher is based on [CleanYourTV by Gathin](https://github.com/Gathin23/cleanyourtv), with changes to bundle the theme in the APK. The theme publisher confirmed permission to redistribute the supplied Spider-Man wallpaper. App names and marks belong to their respective owners. This independent fan customization is not affiliated with Marvel, Sony, Google, Netflix, JioHotstar, or the app publishers.
