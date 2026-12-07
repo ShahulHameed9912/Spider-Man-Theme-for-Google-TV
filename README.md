@@ -1,12 +1,12 @@
-# Red Hero theme for CleanYourTV
+# Spider-Man Theme for Google TV
 
-A red and black Android TV home screen with a Spider-Man wallpaper, rounded cards, vertical app browsing, and a four-app dock.
+A red and black Android TV home screen with a Spider-Man wallpaper, rounded cards, vertical app browsing, and a four-app dock. Built on [CleanYourTV](https://github.com/Gathin23/cleanyourtv).
 
-![Red Hero on TV](screenshot.png)
+![Spider-Man theme on TV](screenshot.png)
 
 ## Download
 
-Download [Red Hero v1.0.0](https://github.com/ShahulHameed9912/CleanYourTV-Red-Hero-Theme/releases/tag/v1.0.0) and choose **Red-Hero-CleanYourTV-v1.0.0.zip** under Assets. The ZIP contains the customized APK, wallpaper, theme configuration, card banners, and installation guide.
+Download [Spider-Man Theme for Google TV v1.0.0](https://github.com/ShahulHameed9912/Spider-Man-Theme-for-Google-TV/releases/tag/v1.0.0) and choose **Red-Hero-CleanYourTV-v1.0.0.zip** under Assets. The ZIP contains the customized APK, wallpaper, theme configuration, card banners, and installation guide.
 
 The default dock is YouTube, JioHotstar, Netflix, and Play Store. NetMirror appears in the app grid when installed. Multi-Screen Share and Google Play Games are hidden from this launcher, but remain installed on the TV.
 
